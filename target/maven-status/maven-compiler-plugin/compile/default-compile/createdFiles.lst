@@ -1,0 +1,17 @@
+model\Achat.class
+dao\ProduitDao.class
+ui\ProductPanel.class
+dao\AchatDao.class
+ui\VenteDialog.class
+ui\ComptabilitePanel$1.class
+ui\ComptabilitePanel.class
+ui\ComptabilitePanel$2.class
+ui\AchatDialog.class
+model\Vente.class
+ui\AddProductDialog.class
+ui\StockPanel$1.class
+model\Produit.class
+ui\ProductPanel$1.class
+dao\VenteDao.class
+app\MainFrame.class
+ui\StockPanel.class
